@@ -44,23 +44,18 @@ Sunday                   38 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   3 hrs 57 mins       █████████████████████████   99.13 % 
+Python                   3 hrs 56 mins       █████████████████████████   99.14 % 
 Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
-CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-CSV/TSV                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-PyCharm                  3 hrs 59 mins       █████████████████████████   100.00 % 
+PyCharm                  3 hrs 58 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-VVP                      3 hrs 58 mins       █████████████████████████   99.79 % 
+VVP                      3 hrs 58 mins       █████████████████████████   99.83 % 
 knowledge_base.py        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
-results_without.csv      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-main.py                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-results_with.csv         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Mac                      3 hrs 59 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 58 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -80,5 +75,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/wxrstvrsn/wxrstvrsn/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 05:50:24 UTC
+ Last Updated on 01/12/2026 13:53:44 UTC
 <!--END_SECTION:waka-->
