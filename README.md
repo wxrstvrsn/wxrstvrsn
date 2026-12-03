@@ -44,18 +44,17 @@ Sunday                   38 commits          ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   3 hrs 56 mins       █████████████████████████   99.14 % 
-Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Python                   2 hrs 9 mins        █████████████████████████   99.57 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 🔥 Editors: 
-PyCharm                  3 hrs 58 mins       █████████████████████████   100.00 % 
+PyCharm                  2 hrs 10 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-VVP                      3 hrs 58 mins       █████████████████████████   99.83 % 
-knowledge_base.py        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+VVP                      2 hrs 10 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      3 hrs 58 mins       █████████████████████████   100.00 % 
+Mac                      2 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -75,5 +74,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/wxrstvrsn/wxrstvrsn/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 19:48:52 UTC
+ Last Updated on 03/12/2026 23:23:42 UTC
 <!--END_SECTION:waka-->
