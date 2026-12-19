@@ -19,43 +19,6 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-172%20hrs%2040%20mins-blue?style=flat)
 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
-🌆 Daytime                144 commits         ██████░░░░░░░░░░░░░░░░░░░   23.38 % 
-🌃 Evening                214 commits         █████████░░░░░░░░░░░░░░░░   34.74 % 
-🌙 Night                  221 commits         █████████░░░░░░░░░░░░░░░░   35.88 % 
-```
-📅 **I'm Most Productive on Friday** 
-
-```text
-Monday                   95 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-Tuesday                  122 commits         █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
-Wednesday                102 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-Thursday                 62 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
-Friday                   127 commits         █████░░░░░░░░░░░░░░░░░░░░   20.62 % 
-Saturday                 70 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
-Sunday                   38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Python                   1 hr 35 mins        █████████████████████████   100.00 % 
-
-🔥 Editors: 
-PyCharm                  1 hr 35 mins        █████████████████████████   100.00 % 
-
-🐱‍💻 Projects: 
-VVP                      1 hr 35 mins        █████████████████████████   100.00 % 
-
-💻 Operating System: 
-Mac                      1 hr 35 mins        █████████████████████████   100.00 % 
-```
-
 **I Mostly Code in C++** 
 
 ```text
@@ -73,5 +36,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/wxrstvrsn/wxrstvrsn/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 03:43:21 UTC
+ Last Updated on 19/12/2026 03:39:15 UTC
 <!--END_SECTION:waka-->
